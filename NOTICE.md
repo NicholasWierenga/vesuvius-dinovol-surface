@@ -10,6 +10,10 @@
 
 [Scan citation](https://scrollprize.org/data#how-to-cite) — G. Angelotti, S. Parsons, S. Johnson, E. R. Dal Prà, J. Rudolph, P. Tafforeau, A. Mirone, P. Henderson, H. Schilling, F. McDonald, D. Josey, Y. Nader, C. S. Parker and W. B. Seales. *Vesuvius Challenge – CT Scans of Herculaneum Papyri*. Vesuvius Challenge.
 
+## Shortlist evidence
+
+The [comparison table](docs/shortlist/comparison.csv) summarizes rankings and overlap statistics derived from the PHerc. 841 geometry and embeddings credited above. Retain their [CC BY-NC 4.0 terms](https://creativecommons.org/licenses/by-nc/4.0/). No real-query list, detailed click record or input token array accompanies the table.
+
 ## Software and disclosure
 
 The optional geometry check uses [Villa’s vc_reader](https://github.com/ScrollPrize/villa/tree/54e1f07ad8097953035351f4b1db834ee1d59c99/vc_reader). Dependencies retain their own terms. See [prior work and pinned sources](research/rights.md) for Shivam Gupta’s renderer, Ryan Campbell’s Villa work, V Swarm, Bruno Pavei and Chase Hendrick’s viewers. [Feature provenance](research/store.md) records the storage convention and checks.

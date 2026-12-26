@@ -10,6 +10,7 @@ Select one point on a registered PHerc. 841 surface. Switch between two disjoint
 |---|---|
 | Explore two generated fields without downloading scroll data | [Install and try the demo](#try-it-offline) |
 | Fix a query and inspect a second view | [Linked viewer, masks and paired exports](LINKED_VIEWER.md) |
+| Step through up to ten hits without reusing the same input tokens in one list | [Shortlist navigation and replay](SHORTLIST.md) |
 | Explore one window or a subsampled grid | [Single-field viewer](VIEWER.md) |
 | Get a first result from a public mesh | [Small crop, local preview and quantitative TIFFs](QUICKSTART.md) |
 | Connect the calculation to your own software | [Two-field Python API](#connect-a-click-handler-or-notebook) |
@@ -18,6 +19,8 @@ Select one point on a registered PHerc. 841 surface. Switch between two disjoint
 The small real example uses one feature chunk and its matching scale chunk. Most locations need more. Preview the plan before downloading. The full study has 134 such pairs. No model, source CT or GPU is needed.
 
 **Read the maps as similarities.** Nearby points may share the same interpolated features. The highest scores can describe one local neighborhood, even when many pixels match. A score cannot confirm that two locations are on the same sheet or contain the same writing.
+
+For a less repetitive tour, run `python -B browse_hits.py` on the generated demo. Press **B**, then **N** or **P** to move through a shortlist. Press **Enter** to choose the cursor position as a new reference. The same tokens can recur across different lists. A simpler rule tied the default choices in [all 48 comparisons](docs/shortlist/RESULTS.md).
 
 Original software is [MIT licensed](LICENSE). Follow the [source credits and noncommercial data terms](NOTICE.md) for the mesh, features and their derivatives. OpenAI Codex and AI subagents developed and tested this work. There has been no human technical review.
 
