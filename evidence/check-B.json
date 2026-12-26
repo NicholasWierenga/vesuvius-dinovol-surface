@@ -1,0 +1,157 @@
+{
+  "pixels": 262144,
+  "geometry": 150816,
+  "vertices": 5835,
+  "invalid_vertices": 0,
+  "source": {
+    "requests": 21,
+    "hits": 0,
+    "decoded_pairs": 21,
+    "compressed_bytes": 27595527,
+    "decoded_bytes": 34981632,
+    "rows": 5835
+  },
+  "sampled_rows": 4616,
+  "sampled_supported": 2861,
+  "seam_count": 5573,
+  "seam_samples": 358,
+  "edge_samples": 285,
+  "negatives": {
+    "omit_scales": {
+      "paired": 45776,
+      "lost": 0,
+      "median": 0.003669323098110508,
+      "p95": 0.017993349724668668,
+      "max": 0.07491864432365314
+    },
+    "no_final_normalization": {
+      "paired": 45776,
+      "lost": 0,
+      "median": 0.03224300758820754,
+      "p95": 0.11951905911630667,
+      "max": 0.29248818350854044
+    },
+    "shift_half_voxel": {
+      "paired": 42540,
+      "lost": 3236,
+      "median": 0.00808311400867863,
+      "p95": 0.026527560970604634,
+      "max": 0.08144356884702747
+    }
+  },
+  "methods": {
+    "tiled": {
+      "memory_bytes": 30601860,
+      "ref_max": 5.854289455431427e-07,
+      "prototype_max": 1.3966465761683367e-08,
+      "tiled_max": 0.0,
+      "seam_max": 0.0,
+      "self_error": 2.980232238769531e-07,
+      "winning_prototype": {
+        "changed": 0,
+        "max_lost_cosine": 0.0,
+        "margin_at_most_4e_5": 91
+      }
+    },
+    "gather": {
+      "memory_bytes": 29553280,
+      "ref_max": 5.854289455431427e-07,
+      "prototype_max": 1.3966465761683367e-08,
+      "tiled_max": 6.556510925292969e-07,
+      "seam_max": 4.76837158203125e-07,
+      "self_error": 2.980232238769531e-07,
+      "winning_prototype": {
+        "changed": 0,
+        "max_lost_cosine": 0.0,
+        "margin_at_most_4e_5": 91
+      }
+    },
+    "reuse": {
+      "memory_bytes": 30601860,
+      "ref_max": 3.634229008842027e-07,
+      "prototype_max": 1.3966465761683367e-08,
+      "tiled_max": 6.556510925292969e-07,
+      "seam_max": 5.364418029785156e-07,
+      "self_error": 1.7881393432617188e-07,
+      "winning_prototype": {
+        "changed": 0,
+        "max_lost_cosine": 0.0,
+        "margin_at_most_4e_5": 91
+      },
+      "single_max": 5.960464477539062e-07,
+      "oracle_single_max": 2.7873046137827373e-07
+    },
+    "sparse": {
+      "memory_bytes": 21960656,
+      "ref_max": 3.002441268940004e-07,
+      "prototype_max": 1.3966465761683367e-08,
+      "tiled_max": 7.152557373046875e-07,
+      "seam_max": 4.76837158203125e-07,
+      "self_error": 2.384185791015625e-07,
+      "winning_prototype": {
+        "changed": 0,
+        "max_lost_cosine": 0.0,
+        "margin_at_most_4e_5": 91
+      },
+      "single_max": 7.152557373046875e-07,
+      "oracle_single_max": 2.5426306937692544e-07
+    },
+    "native": {
+      "memory_bytes": 21960656,
+      "ref_max": 3.002441268940004e-07,
+      "prototype_max": 1.3966465761683367e-08,
+      "tiled_max": 7.152557373046875e-07,
+      "seam_max": 4.76837158203125e-07,
+      "self_error": 2.384185791015625e-07,
+      "winning_prototype": {
+        "changed": 0,
+        "max_lost_cosine": 0.0,
+        "margin_at_most_4e_5": 91
+      },
+      "single_max": 7.152557373046875e-07,
+      "oracle_single_max": 1.8989789518641942e-07
+    },
+    "hybrid": {
+      "memory_bytes": 30363056,
+      "ref_max": 3.414501734688713e-07,
+      "prototype_max": 1.3966465761683367e-08,
+      "tiled_max": 7.748603820800781e-07,
+      "seam_max": 4.76837158203125e-07,
+      "self_error": 1.7881393432617188e-07,
+      "winning_prototype": {
+        "changed": 0,
+        "max_lost_cosine": 0.0,
+        "margin_at_most_4e_5": 91
+      },
+      "single_max": 6.556510925292969e-07,
+      "oracle_single_max": 2.2138711552877055e-07
+    },
+    "fast": {
+      "memory_bytes": 30601860,
+      "ref_max": 3.414501734688713e-07,
+      "prototype_max": 1.3966465761683367e-08,
+      "tiled_max": 7.152557373046875e-07,
+      "seam_max": 4.76837158203125e-07,
+      "self_error": 1.7881393432617188e-07,
+      "winning_prototype": {
+        "changed": 0,
+        "max_lost_cosine": 0.0,
+        "margin_at_most_4e_5": 91
+      },
+      "single_max": 7.152557373046875e-07,
+      "oracle_single_max": 2.0404544753827025e-07
+    }
+  },
+  "scale_range": [
+    0.0011806488037109375,
+    0.00385284423828125
+  ],
+  "vertex_norm_range": [
+    0.9978355092452073,
+    1.0024533093618955
+  ],
+  "valid": 150816,
+  "mask_sha256": "06c7b8e682474e6ee94e8a82b5ab0ed0f6b37fe6bed3dfc5c503265ea4ce77bc",
+  "rescued": 0,
+  "regular_min_mixture_norm": 0.6999819278717041
+}

@@ -1,0 +1,29 @@
+{
+  "method": "tiled",
+  "field": "B",
+  "pid": 61684,
+  "geometry_s": 0.08213149989023805,
+  "local_io_s": 0.1300370004028082,
+  "setup_s": 0.016880299896001816,
+  "initial_rss_bytes": 69296128,
+  "io": {
+    "requests": 21,
+    "hits": 0,
+    "decoded_pairs": 21,
+    "compressed_bytes": 27595527,
+    "decoded_bytes": 34981632,
+    "rows": 5835
+  },
+  "batch_total_s": 0.5446367999538779,
+  "projection_s": 0.3324682996608317,
+  "batch_cpu_s": 0.546875,
+  "peak_bytes": 126849024,
+  "valid": 150816,
+  "threads": [
+    {
+      "internal_api": "openblas",
+      "version": "0.3.34.237.2",
+      "num_threads": 1
+    }
+  ]
+}

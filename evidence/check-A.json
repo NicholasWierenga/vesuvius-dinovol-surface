@@ -1,0 +1,161 @@
+{
+  "pixels": 1048576,
+  "geometry": 1048576,
+  "vertices": 46428,
+  "invalid_vertices": 0,
+  "source": {
+    "requests": 113,
+    "hits": 0,
+    "decoded_pairs": 113,
+    "compressed_bytes": 147940836,
+    "decoded_bytes": 188234496,
+    "rows": 46428
+  },
+  "sampled_rows": 4627,
+  "sampled_supported": 4627,
+  "seam_count": 40841,
+  "seam_samples": 412,
+  "edge_samples": 278,
+  "negatives": {
+    "omit_scales": {
+      "paired": 74032,
+      "lost": 0,
+      "median": 0.004620680812840314,
+      "p95": 0.02545682513388478,
+      "max": 0.13219006446673387
+    },
+    "no_final_normalization": {
+      "paired": 74032,
+      "lost": 0,
+      "median": 0.04080307933703001,
+      "p95": 0.17339253018397432,
+      "max": 0.40776061054941937
+    },
+    "shift_half_voxel": {
+      "paired": 73632,
+      "lost": 400,
+      "median": 0.008928212343515669,
+      "p95": 0.031340689785642764,
+      "max": 0.07957174501709183
+    }
+  },
+  "methods": {
+    "tiled": {
+      "memory_bytes": 166736388,
+      "ref_max": 4.0268995804559893e-07,
+      "prototype_max": 1.4757884136962218e-08,
+      "tiled_max": 0.0,
+      "seam_max": 0.0,
+      "self_error": 2.980232238769531e-07,
+      "winning_prototype": {
+        "changed": 0,
+        "max_lost_cosine": 0.0,
+        "margin_at_most_4e_5": 298
+      }
+    },
+    "gather": {
+      "memory_bytes": 162542080,
+      "ref_max": 4.115095969536853e-07,
+      "prototype_max": 1.4757884136962218e-08,
+      "tiled_max": 6.556510925292969e-07,
+      "seam_max": 5.960464477539062e-07,
+      "self_error": 1.1920928955078125e-07,
+      "winning_prototype": {
+        "changed": 0,
+        "max_lost_cosine": 0.0,
+        "margin_at_most_4e_5": 298
+      }
+    },
+    "reuse": {
+      "memory_bytes": 166736388,
+      "ref_max": 3.373538131068443e-07,
+      "prototype_max": 1.4757884136962218e-08,
+      "tiled_max": 7.152557373046875e-07,
+      "seam_max": 6.556510925292969e-07,
+      "self_error": 2.384185791015625e-07,
+      "winning_prototype": {
+        "changed": 0,
+        "max_lost_cosine": 0.0,
+        "margin_at_most_4e_5": 298
+      },
+      "single_max": 6.556510925292969e-07,
+      "oracle_single_max": 2.9004388157893857e-07
+    },
+    "sparse": {
+      "memory_bytes": 99017204,
+      "ref_max": 3.077185519728687e-07,
+      "prototype_max": 1.4757884136962218e-08,
+      "tiled_max": 7.152557373046875e-07,
+      "seam_max": 6.556510925292969e-07,
+      "self_error": 1.7881393432617188e-07,
+      "winning_prototype": {
+        "changed": 0,
+        "max_lost_cosine": 0.0,
+        "margin_at_most_4e_5": 298
+      },
+      "single_max": 7.152557373046875e-07,
+      "oracle_single_max": 2.3221117761984544e-07,
+      "stride8_max": 4.172325134277344e-07,
+      "stride8_dense_max": 5.364418029785156e-07
+    },
+    "native": {
+      "memory_bytes": 99017204,
+      "ref_max": 3.077185519728687e-07,
+      "prototype_max": 1.4757884136962218e-08,
+      "tiled_max": 7.152557373046875e-07,
+      "seam_max": 6.556510925292969e-07,
+      "self_error": 1.7881393432617188e-07,
+      "winning_prototype": {
+        "changed": 0,
+        "max_lost_cosine": 0.0,
+        "margin_at_most_4e_5": 298
+      },
+      "single_max": 7.152557373046875e-07,
+      "oracle_single_max": 1.765814838794455e-07
+    },
+    "hybrid": {
+      "memory_bytes": 165873524,
+      "ref_max": 2.777491683314537e-07,
+      "prototype_max": 1.4757884136962218e-08,
+      "tiled_max": 7.152557373046875e-07,
+      "seam_max": 6.556510925292969e-07,
+      "self_error": 1.7881393432617188e-07,
+      "winning_prototype": {
+        "changed": 0,
+        "max_lost_cosine": 0.0,
+        "margin_at_most_4e_5": 298
+      },
+      "single_max": 7.152557373046875e-07,
+      "oracle_single_max": 2.0243253973095676e-07
+    },
+    "fast": {
+      "memory_bytes": 166736388,
+      "ref_max": 3.239565340429351e-07,
+      "prototype_max": 1.4757884136962218e-08,
+      "tiled_max": 7.748603820800781e-07,
+      "seam_max": 6.556510925292969e-07,
+      "self_error": 1.7881393432617188e-07,
+      "winning_prototype": {
+        "changed": 0,
+        "max_lost_cosine": 0.0,
+        "margin_at_most_4e_5": 298
+      },
+      "single_max": 7.152557373046875e-07,
+      "oracle_single_max": 2.3200794097011368e-07
+    }
+  },
+  "scale_range": [
+    0.0011682510375976562,
+    0.004085540771484375
+  ],
+  "vertex_norm_range": [
+    0.9972244406871315,
+    1.002797665498742
+  ],
+  "valid": 1048576,
+  "mask_sha256": "ee78cd29d3a534713b36e6ff6fa3668c8a8f851a542d5eb2401c25ca4e057d02",
+  "rescued": 0,
+  "regular_min_mixture_norm": 0.6419135928153992,
+  "stride8_pixels": 16384,
+  "stride8_dense_bytes": 31457280
+}

@@ -1,0 +1,2 @@
+# Optional desktop dependency. Install the numerical engine first.
+matplotlib==3.11.2

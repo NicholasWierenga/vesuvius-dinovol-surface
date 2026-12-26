@@ -1,0 +1,99 @@
+{
+  "A": {
+    "mesh": "20260220213127-on-20250821151531-9.366um.tifxyz",
+    "uv": [
+      256,
+      2304
+    ],
+    "step_uv": [
+      1,
+      1
+    ],
+    "shape": [
+      1024,
+      1024
+    ],
+    "valid": 1048576,
+    "sha256": "a4058c71aa157e9e074a5332ab4044b66ff259db780c9a985f360d3e5381f1c8",
+    "requests": 113,
+    "same_input_oracle_max": 3.7839765831826355e-07,
+    "oracle_pixels": 1274,
+    "voxel_max": 0.0023095703127182787,
+    "shifted_stencils": 238,
+    "different_geometry_max": 0.00016225874423980713,
+    "scores_changed_at_least_2e_5": 799154,
+    "comparisons": 16777216,
+    "mask_difference": 0
+  },
+  "B": {
+    "mesh": "20260220213127-on-20250821151531-9.366um.tifxyz",
+    "uv": [
+      256,
+      1152
+    ],
+    "step_uv": [
+      1,
+      1
+    ],
+    "shape": [
+      512,
+      512
+    ],
+    "valid": 150816,
+    "sha256": "1f6564b2102baf0a87219b26ce3b979ec859b3142b3cea22b43c6d2dc224531b",
+    "requests": 21,
+    "same_input_oracle_max": 2.619726543473533e-07,
+    "oracle_pixels": 1070,
+    "voxel_max": 0.0019335937504365575,
+    "shifted_stencils": 30,
+    "different_geometry_max": 0.0001512765884399414,
+    "scores_changed_at_least_2e_5": 65820,
+    "comparisons": 2413056,
+    "mask_difference": 0
+  },
+  "C": {
+    "mesh": "20260220213127-on-20250821151531-9.366um.tifxyz",
+    "uv": [
+      0,
+      0
+    ],
+    "step_uv": [
+      1,
+      1
+    ],
+    "shape": [
+      256,
+      256
+    ],
+    "valid": 0,
+    "sha256": "80e7a49a26e22e2d654aa8b491b9eee7e24a6e6a4a0eb7d9b3086eda6b80afd3",
+    "requests": 0
+  },
+  "A8": {
+    "mesh": "20260220213127-on-20250821151531-9.366um.tifxyz",
+    "uv": [
+      256,
+      2304
+    ],
+    "step_uv": [
+      8,
+      8
+    ],
+    "shape": [
+      128,
+      128
+    ],
+    "valid": 16384,
+    "sha256": "cab70b3e61dbbe8d5151ec24ae3775cea4b1a27a9b69f8c64362355a8028c53e",
+    "requests": 113,
+    "same_input_oracle_max": 2.384185793236071e-07,
+    "oracle_pixels": 1044,
+    "voxel_max": 0.001992187499126885,
+    "shifted_stencils": 6,
+    "different_geometry_max": 0.0001250915229320526,
+    "scores_changed_at_least_2e_5": 11168,
+    "comparisons": 262144,
+    "mask_difference": 0,
+    "stride_check_max": 5.364418029785156e-07
+  }
+}

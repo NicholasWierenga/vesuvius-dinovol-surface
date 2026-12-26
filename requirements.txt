@@ -1,0 +1,10 @@
+numpy==2.5.5
+scipy==1.18.1
+tifffile==2026.12.12
+zstandard==0.26.0
+requests==2.34.2
+urllib3==2.8.1
+threadpoolctl==3.8.0
+psutil==7.2.2
+pytest==9.2.0
+

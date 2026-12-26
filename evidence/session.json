@@ -1,0 +1,19 @@
+{
+  "setup_s": 2.274761399719864,
+  "query_seconds": [
+    0.031310600228607655,
+    0.03464259998872876,
+    0.03461700025945902
+  ],
+  "setup_io": {
+    "requests": 134,
+    "hits": 0,
+    "decoded_pairs": 134,
+    "compressed_bytes": 175536363,
+    "decoded_bytes": 223216128,
+    "rows": 52263
+  },
+  "query_io_pairs": 0,
+  "peak_including_reread_bytes": 258699264,
+  "checks": "A center, B center, A center both fields against exported TIFFs"
+}

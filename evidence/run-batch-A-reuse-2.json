@@ -1,0 +1,29 @@
+{
+  "method": "reuse",
+  "field": "A",
+  "pid": 62872,
+  "geometry_s": 0.5357699003070593,
+  "local_io_s": 0.6989402999170125,
+  "setup_s": 1.7082242998294532,
+  "initial_rss_bytes": 68169728,
+  "io": {
+    "requests": 113,
+    "hits": 0,
+    "decoded_pairs": 113,
+    "compressed_bytes": 147940836,
+    "decoded_bytes": 188234496,
+    "rows": 46428
+  },
+  "batch_total_s": 3.0857703001238406,
+  "projection_s": 1.8510600998997688,
+  "batch_cpu_s": 3.046875,
+  "peak_bytes": 307449856,
+  "valid": 1048576,
+  "threads": [
+    {
+      "internal_api": "openblas",
+      "version": "0.3.34.237.2",
+      "num_threads": 1
+    }
+  ]
+}

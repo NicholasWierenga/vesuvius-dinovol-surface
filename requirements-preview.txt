@@ -1,0 +1,4 @@
+numpy==2.5.5
+tifffile==2026.12.12
+zstandard==0.26.0
+

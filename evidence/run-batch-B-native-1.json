@@ -1,0 +1,29 @@
+{
+  "method": "native",
+  "field": "B",
+  "pid": 5024,
+  "geometry_s": 0.07941810041666031,
+  "local_io_s": 0.11817529983818531,
+  "setup_s": 0.017365199979394674,
+  "initial_rss_bytes": 69533696,
+  "io": {
+    "requests": 21,
+    "hits": 0,
+    "decoded_pairs": 21,
+    "compressed_bytes": 27595527,
+    "decoded_bytes": 34981632,
+    "rows": 5835
+  },
+  "batch_total_s": 0.2448101001791656,
+  "projection_s": 0.04721669992431998,
+  "batch_cpu_s": 0.25,
+  "peak_bytes": 126824448,
+  "valid": 150816,
+  "threads": [
+    {
+      "internal_api": "openblas",
+      "version": "0.3.34.237.2",
+      "num_threads": 1
+    }
+  ]
+}
